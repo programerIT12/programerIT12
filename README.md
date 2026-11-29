@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Kyrylo 👋
 
-<!--
-**programerIT12/programerIT12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer based in the UK. I build fast, responsive websites, from a Figma layout to a live site, with React, Next.js and WordPress.
 
-Here are some ideas to get you started:
+- 💼 Freelancing on Upwork: Top Rated, 100% Job Success, 5.0 reviews
+- 🎯 Open to junior frontend developer roles in the UK (on-site, hybrid or remote)
+- 📚 Computer Science at V. N. Karazin Kharkiv National University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Stack
+
+HTML · CSS / SCSS · JavaScript · TypeScript · React · Next.js · Node.js · Vite · PHP · WordPress · Elementor · WooCommerce · Git
+
+## 🚀 Featured projects
+
+| Project | Stack | Links |
+|---|---|---|
+| Law firm website | Next.js, React, TypeScript | [Live](https://stephen-thomas-law-firm.vercel.app) · [Code](https://github.com/programerIT12/Bankruptcy-Attorney-Website) |
+| Olymp Construction (client work) | WordPress, Elementor | [Live](https://olympconstruction.com/) |
+| Coca, multi-page website | Vite, SCSS, JavaScript | [Live](https://programerit12.github.io/Coca-Website/) · [Code](https://github.com/programerIT12/Coca-Website) |
+| Shop.co, e-commerce storefront | HTML, CSS, JavaScript | [Live](https://programerit12.github.io/Shop.co-Website/) · [Code](https://github.com/programerIT12/Shop.co-Website) |
+
+## 📫 Contact
+
+[Portfolio](https://portfolio.pelekhatyi-kyrylo.xyz/en/home-eng/) · [LinkedIn](https://www.linkedin.com/in/kyrylo-pelekhatyi-697375420) · [Upwork](https://www.upwork.com/freelancers/kyrylop2020) · [Telegram](https://t.me/Kyrylo_Pelekhatyi)
